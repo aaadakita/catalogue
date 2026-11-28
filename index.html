@@ -181,9 +181,10 @@ st.addEventListener("click",e=>{if(Math.abs(mv)>10)return;const d=e.target.close
 st.addEventListener("keydown",e=>{if(e.key=="ArrowLeft")go(c-1);if(e.key=="ArrowRight")go(c+1);if(e.key=="Enter"&&e.target.classList.contains("card")){const i=+e.target.dataset.i;i==c?openD(i,1):go(i)}});
 const det=$("#det");let di=0;
 function fill(i){di=(i+N)%N;const p=P[di];$("#dt").textContent=p[1];$("#dd").textContent=p[2];rend(p[0]);$("#dw").href=WA+encodeURIComponent(`Hi Ada Kita! Saya tertarik dengan produk ${p[1]} dan ingin bertanya lebih lanjut.`)}
-function openD(i,push){fill(i);c=di;r();det.classList.add("o");document.body.style.overflow="hidden";if(push)location.hash=P[di][0];det.scrollTop=0}
-function closeD(){det.classList.remove("o");document.body.style.overflow=""}
-$("#bk").onclick=()=>{if(location.hash.slice(1)&&P.some(p=>p[0]==location.hash.slice(1)))history.back();else closeD()};
+let pushed=false;
+function openD(i,push){const was=det.classList.contains("o");fill(i);c=di;r();det.classList.add("o");document.body.style.overflow="hidden";if(push){const u="#"+P[di][0];if(was)history.replaceState(null,"",u);else{history.pushState(null,"",u);pushed=true}}det.scrollTop=0}
+function closeD(){det.classList.remove("o");document.body.style.overflow="";pushed=false}
+$("#bk").onclick=()=>{if(pushed)history.back();else{history.replaceState(null,"",location.pathname+location.search);closeD()}};
 $("#dp").onclick=()=>openD(di-1,1);$("#dn").onclick=()=>openD(di+1,1);
 function route(){const i=P.findIndex(p=>p[0]==location.hash.slice(1));if(i>=0)openD(i,0);else closeD()}
 addEventListener("hashchange",route);
