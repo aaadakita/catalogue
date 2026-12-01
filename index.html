@@ -105,6 +105,10 @@ header{animation:dn .7s cubic-bezier(.22,.8,.2,1) both}@keyframes dn{from{transf
 .kg>div{transition:transform .35s}.kg>div:hover i{transform:translateY(-6px) rotate(-5deg) scale(1.05)}
 .js #isl polygon{opacity:0;transition:opacity .9s}.js .mp.in #isl polygon{opacity:1}.mp.in #isl polygon:nth-child(2){transition-delay:.15s}.mp.in #isl polygon:nth-child(3){transition-delay:.3s}.mp.in #isl polygon:nth-child(4){transition-delay:.45s}.mp.in #isl polygon:nth-child(5){transition-delay:.6s}.mp.in #isl polygon:nth-child(6){transition-delay:.75s}
 main{overflow-x:clip}
+.ph{position:relative}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#f6f2f0}
+.th{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.th button{width:68px;height:68px;border:1px solid var(--ln);border-radius:10px;padding:0;background:#fff;cursor:pointer;overflow:hidden}.th button.on{border-color:var(--b1);box-shadow:0 0 0 2px rgba(90,16,39,.15)}.th img{width:100%;height:100%;object-fit:contain}
+#pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;max-width:920px;margin:0 auto}#pl .lt{height:110px;background:#fff}#pl .lt img{max-height:72px}
+.many{text-align:center;margin:28px 0 0;color:var(--mu);font-weight:600}
 .js .rv.z:not(.in){transform:scale(.92) translateY(24px)}.js .rv.p:not(.in){transform:translateY(28px) scale(.82)}.js .rv.l:not(.in){transform:translateX(-56px)}.js .rv.r:not(.in){transform:translateX(56px)}.js .rv.f:not(.in){transform:none}
 .js .rv.p.in{transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
 .js .rv .w{display:inline-block;opacity:0;transform:translateY(.7em)}
@@ -114,7 +118,7 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 @keyframes bn{0%{transform:scale(.5) rotate(-14deg)}60%{transform:scale(1.12) rotate(5deg)}100%{transform:none}}
 .kg>div.in i{animation:bn .9s cubic-bezier(.22,.8,.2,1) calc(var(--d,0s) + .25s) backwards}
 .stage.pre .card{transform:translateX(-50%) scale(.5)!important;opacity:0!important}
-.js .lt{opacity:0;transform:scale(.8)}.js .pp.in .lt{opacity:1;transform:none;transition:opacity .5s,transform .6s cubic-bezier(.34,1.56,.64,1);transition-delay:calc(var(--n,0)*.07s + .35s)}
+.js .lt{opacity:0;transform:scale(.8)}.js #pl.in .lt{opacity:1;transform:none;transition:opacity .5s,transform .6s cubic-bezier(.34,1.56,.64,1);transition-delay:calc(var(--n,0)*.07s + .35s)}
 #pb{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--b1),var(--b2));transform-origin:left;transform:scaleX(0);z-index:60}
 .links a.on{color:var(--b1)}.links a.on::after{transform:scaleX(1)}
 .dot{translate:0 calc(var(--sy,0)*var(--k,.1)*-1px)}.hero .wrap{translate:0 calc(var(--sy,0)*.18px);opacity:calc(1 - var(--sy,0)/650)}
@@ -127,7 +131,7 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 <div id="pb" aria-hidden="true"></div>
 <header id="hd"><div class="wrap"><nav>
 <a class="logo" href="#top" aria-label="Ada Kita, kembali ke atas"><img class="lg" src="assets/images/Logo.png" alt="Ada Kita" width="100"></a>
-<div class="links"><a href="#top">Beranda</a><a href="#products">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#testimonials">Testimoni</a><a href="#jangkauan">Jangkauan</a><a href="#contact">Kontak</a></div>
+<div class="links"><a href="#top">Beranda</a><a href="#products">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#kolaborasi">Partner</a><a href="#contact">Kontak</a></div>
 <button class="bg" aria-label="Buka menu" aria-expanded="false">☰</button>
 </nav></div></header>
 
@@ -137,7 +141,7 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 <div class="wrap"><span class="badge">Your Event &amp; Community Partner</span>
 <h1>Everything Your<br><em>Organization Needs.</em></h1>
 <p>Partner andalan buat segala keperluan organisasi, kepanitiaan, dan komunitas kamu. Mulai dari lanyard + ID card, t-shirt, jersey, vest, hingga aneka printing semuanya hadir dengan kualitas juara dan harga kantong mahasiswa!</p>
-<div class="cta"><a class="btn wa" data-m="Hi Ada Kita! Saya tertarik dengan produk merchandise Ada Kita dan ingin berkonsultasi mengenai kebutuhan saya." target="_blank" rel="noopener">Hubungi Kami</a><a class="btn o" href="#products">Lihat Produk</a></div>
+<div class="cta"><a class="btn wa" data-m="Hi Ada Kita! Saya tertarik dengan produk merchandise Ada Kita dan ingin berkonsultasi mengenai kebutuhan saya." target="_blank" rel="noopener">Hubungi Kami</a><a class="btn o" href="#products">Lihat Produk</a><a class="btn o" href="https://instagram.com/aada.kita" target="_blank" rel="noopener" style="gap:8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Ikuti di Instagram</a></div>
 <div class="trust"><span>Harga Mahasiswa</span><span>Kualitas Bersaing</span><span>Pengerjaan Tepat Waktu</span></div></div>
 </section>
 
@@ -159,11 +163,10 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 </div></div></section>
 
 
-<section id="testimonials"><div class="wrap c"><h2>Kata Mereka Tentang Ada Kita</h2><p class="sub">Kata teman-teman panitia, organisasi, dan komunitas yang udah percayain kebutuhannya ke Ada Kita.</p>
+<section id="testimonials" hidden><div class="wrap c"><h2>Kata Mereka Tentang Ada Kita</h2><p class="sub">Kata teman-teman panitia, organisasi, dan komunitas yang udah percayain kebutuhannya ke Ada Kita.</p>
 <div style="border:1px dashed var(--ln);border-radius:20px;padding:48px 24px;max-width:640px;margin:auto;color:var(--mu)"><span style="font-size:64px;line-height:.5;color:var(--b2);display:block">“</span>Contoh tampilan — testimoni asli akan muncul di sini setelah tersedia.</div></div></section>
-<section id="jangkauan" class="cream"><div class="wrap"><div class="c"><h2>Jaringan Kami Terus Tumbuh di Seluruh Indonesia</h2><p class="sub">Menghubungkan organisasi, komunitas, dan mitra acara di seluruh Indonesia.</p></div>
-<div class="mg"><div class="mp"><svg id="map" viewBox="0 0 920 360" role="img" aria-label="Peta sebaran pelanggan Ada Kita di Indonesia"><g id="mg"><g id="isl"></g><g id="mk"></g></g></svg><div class="zb"><button id="zi" aria-label="Perbesar peta">+</button><button id="zo" aria-label="Perkecil peta">−</button></div><p id="mn" class="mnote"></p></div>
-<div class="pp"><h3>Universitas &amp; Event yang Telah Bekerja Sama</h3><div id="pl"></div></div></div></div></section>
+<section id="kolaborasi" class="cream"><div class="wrap"><div class="c"><h2>Telah Berkolaborasi Dengan</h2><p class="sub">Beberapa kampus dan event yang pernah bekerja sama dengan kami.</p></div>
+<div id="pl"></div><p class="many">…and many more events &amp; universities</p></div></section>
 
 
 <section id="contact" class="ct"><div class="wrap">
@@ -174,14 +177,14 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 
 <footer><div class="wrap fg">
 <div><a class="logo" href="#top" aria-label="Ada Kita"><img class="lg" src="assets/images/Logo.png" alt="Ada Kita" width="100"></a><p>Partner merchandise untuk organisasi, kepanitiaan, dan komunitas.</p></div>
-<div><h4>Navigasi</h4><a href="#top">Beranda</a><a href="#products">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#testimonials">Testimoni</a><a href="#jangkauan">Jangkauan</a><a href="#contact">Kontak</a></div>
+<div><h4>Navigasi</h4><a href="#top">Beranda</a><a href="#products">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#kolaborasi">Partner</a><a href="#contact">Kontak</a></div>
 <div><h4>Produk</h4><a href="#lanyard">Lanyard + ID Card</a><a href="#tshirt">T-Shirt</a><a href="#jersey">Jersey</a><a href="#banner">Banner</a><a href="#stiker">Stiker</a></div>
 <div><h4>Kontak</h4><a href="https://wa.me/62895390088080" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/aada.kita" target="_blank" rel="noopener">Instagram</a><a href="mailto:aaadakita@gmail.com">aaadakita@gmail.com</a><a>Indonesia</a></div>
 </div><div class="wrap" style="margin-top:28px">© 2026 Ada Kita</div></footer>
 
 <div id="det" role="dialog" aria-modal="true" aria-label="Detail produk"><div class="wrap">
 <div class="top"><button class="btn o" id="bk">← Kembali</button><div><button class="ar" id="dp" aria-label="Produk sebelumnya">‹</button> <button class="ar" id="dn" aria-label="Produk berikutnya">›</button></div></div>
-<div class="dg"><div class="ph" style="aspect-ratio:1">Foto produk (placeholder)</div><div><h2 id="dt"></h2><p id="dd" class="sub" style="margin-bottom:24px"></p>
+<div class="dg"><div><div class="ph" id="di" style="aspect-ratio:1"></div><div class="th" id="dth"></div></div><div><h2 id="dt"></h2><p id="dd" class="sub" style="margin-bottom:24px"></p>
 <h3 class="dh">Spesifikasi</h3><ul class="dl" id="ds"></ul>
 <a class="btn" id="dw" target="_blank" rel="noopener">Pesan via WhatsApp</a></div><div id="dx"></div></div></div></div>
 
@@ -191,7 +194,8 @@ const N=P.length,$=s=>document.querySelector(s),WA="https://wa.me/62895390088080
 let c=0;const st=$("#stage"),pg=$("#pg");
 $("#mq").innerHTML=[...P,...P,...P,...P].map(p=>`<span>${p[1]}</span><span class="sp">•</span>`).join("");
 document.querySelectorAll(".wa").forEach(a=>a.href=WA+encodeURIComponent(a.dataset.m));
-st.innerHTML=P.map((p,i)=>`<article class="card" data-i="${i}" tabindex="0" aria-label="${p[1]}"><div class="ph">Foto ${p[1]}</div><h3>${p[1]}</h3><p>${p[2]}</p><button class="btn" data-d="${i}">Lihat Detail</button></article>`).join("");
+const KI="assets/katalog/",IMG={lanyard:"lanyard.jpg",tshirt:"tshirt.png",jersey:"jersey.png",banner:"banner.jpg",stiker:"stiker.png"};
+st.innerHTML=P.map((p,i)=>`<article class="card" data-i="${i}" tabindex="0" aria-label="${p[1]}"><div class="ph"><span>Foto ${p[1]}</span><img src="${KI}${IMG[p[0]]}" alt="${p[1]}" loading="lazy" decoding="async" onerror="this.remove()"></div><h3>${p[1]}</h3><p>${p[2]}</p><button class="btn" data-d="${i}">Lihat Detail</button></article>`).join("");
 pg.innerHTML=P.map((p,i)=>`<button data-i="${i}" aria-label="${p[1]}"></button>`).join("");
 const cards=[...st.children],dots=[...pg.children];
 function r(){const w=Math.min(340,innerWidth*.62),gap=w*.82;cards.forEach((el,i)=>{let o=((i-c+N+2)%N)-2;const a=Math.abs(o);el.style.transform=`translateX(calc(-50% + ${o*gap}px)) scale(${a==0?1:a==1?.78:.6})`;el.style.opacity=a<2?(a?.55:1):0;el.style.zIndex=3-a;el.style.pointerEvents=a<2?"auto":"none";el.classList.toggle("on",a==0);el.style.top=a?"36px":"0"});dots.forEach((d,i)=>d.classList.toggle("on",i==c))}
@@ -219,6 +223,7 @@ addEventListener("resize",r);
 const rp=n=>"Rp"+Math.round(n*1000).toLocaleString("id-ID");
 const Q=["12 – 30 pcs","31 – 50 pcs","50 – 100 pcs","> 100 pcs"],TH=["Jumlah","Kaos polos","Sablon DTF","Sablon plastisol"];
 const tv=(n,r)=>({n,head:TH,rows:Q.map((q,i)=>[q,...r[i]])});
+const GAL={tshirt:[["tshirt.png","T-Shirt"],["regular_fit.png","Regular Fit"],["oversize_fit.png","Oversize Fit"],["fitted_tee.png","Fitted Tee"]]};
 const UK=["Ukuran","S","M","L","XL","XXL"];
 const D={
 lanyard:{spek:[["Lanyard","88 cm × 2 cm"],["ID card","56 mm × 88 mm"],["Frame","Transparan"],["Cetak","Full color 2 sisi"],["Bahan","Premium, tahan lama"],["Warna","Tajam, tidak mudah pudar"]],
@@ -238,7 +243,9 @@ stiker:{spek:[["Ukuran","A3"],["Bahan","Kromo atau Vinyl"],["Jenis potongan","Di
  h:[{n:"Die Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",13],["Stiker A3 Vinyl",18]]},{n:"Kiss Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",10],["Stiker A3 Vinyl",15.5]]}],
  cat:["Die Cut: stiker dipotong mengikuti bentuk desain.","Kiss Cut: hanya lapisan stiker yang dipotong, lapisan alas (backing) tetap utuh."]}};
 function tbl(h,rows){return `<div style="overflow-x:auto"><table class="tb"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${typeof c=="number"&&i>0?rp(c):c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
-function rend(s){const d=D[s];$("#ds").innerHTML=d.spek.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("");
+function rend(s){const d=D[s];const nm=P.find(p=>p[0]==s)[1],g=GAL[s]||[[IMG[s],nm]],im=(f,a)=>$("#di").innerHTML=`<span>Foto ${nm}</span><img src="${KI}${f}" alt="${a}" onerror="this.remove()">`;im(g[0][0],g[0][1]);
+$("#dth").innerHTML=g.length>1?g.map((x,i)=>`<button class="${i?"":"on"}" data-f="${x[0]}" data-a="${x[1]}" aria-label="${x[1]}"><img src="${KI}${x[0]}" alt="${x[1]}" loading="lazy"></button>`).join(""):"";
+$("#dth").querySelectorAll("button").forEach(b=>b.onclick=()=>{im(b.dataset.f,b.dataset.a);$("#dth").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b))});$("#ds").innerHTML=d.spek.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("");
 let h=`<h3 class="dh" style="margin-top:36px">Daftar Harga</h3>`;
 if(!d.h)h+=`<p class="sub" style="margin:0">Daftar harga segera menyusul. Hubungi kami via WhatsApp untuk penawaran.</p>`;
 else{if(d.h.length>1)h+=`<div class="tabs" role="tablist">${d.h.map((t,i)=>`<button role="tab" data-t="${i}" class="${i?"":"on"}">${t.n}</button>`).join("")}</div>`;
@@ -248,35 +255,17 @@ $("#dx").innerHTML=h;
 if(d.h){const sh=i=>$("#tw").innerHTML=tbl(d.h[i].head,d.h[i].rows);sh(0);
 $("#dx").querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{sh(+b.dataset.t);$("#dx").querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x==b))})}}
 r();route();
-/* ====== DATA MUDAH DIUBAH ====== */
-// Isi nama kota yang sudah bekerja sama (pilih dari daftar KOTA di bawah), contoh: ["Jakarta","Bandung","Makassar"]
-const LOKASI=[];
-// Logo universitas & event: tambahkan {nama:"Nama", logo:"logos/nama.png"}
-const MITRA={"Universitas":[],"Event":[]};
-/* =============================== */
-const KOTA={"Banda Aceh":[95.32,5.55],"Medan":[98.67,3.6],"Padang":[100.35,-0.95],"Pekanbaru":[101.45,0.5],"Jambi":[103.6,-1.6],"Palembang":[104.75,-2.98],"Bandar Lampung":[105.26,-5.4],"Jakarta":[106.85,-6.2],"Bogor":[106.8,-6.6],"Depok":[106.82,-6.4],"Bandung":[107.6,-6.9],"Semarang":[110.4,-7],"Yogyakarta":[110.37,-7.8],"Solo":[110.82,-7.57],"Surabaya":[112.75,-7.25],"Malang":[112.63,-7.98],"Denpasar":[115.2,-8.65],"Mataram":[116.1,-8.58],"Kupang":[123.6,-10.17],"Pontianak":[109.33,-0.03],"Banjarmasin":[114.6,-3.32],"Balikpapan":[116.83,-1.27],"Samarinda":[117.15,-0.5],"Makassar":[119.4,-5.15],"Palu":[119.87,-0.9],"Kendari":[122.5,-3.97],"Manado":[124.84,1.47],"Ambon":[128.18,-3.7],"Jayapura":[140.7,-2.53]};
-const ISL=[[[95.3,5.6],[97.5,5.2],[98.8,3.8],[100.3,2.3],[102,1.5],[103.6,0.8],[104.4,-1],[106,-3],[106,-5.8],[104.6,-5.9],[102.3,-4],[101,-2.3],[99.5,-0.5],[98.7,1.5],[97,3.2]],[[105.2,-6.8],[106.8,-6.1],[108.5,-6.4],[110.5,-6.8],[112.7,-6.9],[114.5,-7.8],[114.4,-8.7],[111,-8.3],[108,-7.8],[106,-7.4]],[[114.6,-8.2],[119,-8.3],[122.5,-8.4],[125,-9.2],[124,-10.2],[120,-9.9],[116,-9],[114.6,-8.7]],[[109,1.8],[111,1.5],[113.5,3],[115.5,5],[117.5,6.8],[118.8,5.3],[118.8,2],[117.5,0.8],[117.5,-1],[116.5,-3.5],[116,-4],[114.5,-3.8],[112,-3.3],[110.2,-3],[110.2,-1.5],[109,0]],[[119.7,0.5],[121,1],[123,1.2],[125,1.6],[125,1],[123.5,0.4],[121.5,0.3],[121.5,-1],[123.2,-0.8],[123,-1.7],[121.5,-2.2],[122.5,-3.5],[122.2,-5.3],[121.5,-4.2],[121,-2.8],[120.3,-2.5],[120.5,-5.5],[119.5,-5.5],[119.4,-3.5],[118.8,-2.8],[119.8,-0.5]],[[131,-0.8],[134,-0.7],[135.5,-3.3],[138,-1.7],[141,-2.6],[141,-9],[139,-8.2],[138,-8.4],[137.5,-7.3],[135,-4.5],[133,-4],[132.5,-2.8],[131,-1.5]],[[127.5,2],[128.5,1.5],[128.2,0],[127.6,-0.3],[128,0.8]],[[128,-3],[130.5,-3],[130.5,-3.6],[128,-3.8]]];
-const X=o=>((o-94)*20).toFixed(1),Y=a=>((6.5-a)*20).toFixed(1);
-$("#isl").innerHTML=ISL.map(p=>`<polygon points="${p.map(q=>X(q[0])+","+Y(q[1])).join(" ")}"/>`).join("");
-const mk=LOKASI.filter(n=>KOTA[n]);
-$("#mk").innerHTML=mk.map(n=>{const x=X(KOTA[n][0]),y=Y(KOTA[n][1]);return `<g><title>${n}</title><circle class="pl" cx="${x}" cy="${y}" r="9"/><circle class="dt" cx="${x}" cy="${y}" r="4.5"/></g>`}).join("");
-$("#mn").textContent=mk.length?`${mk.length} kota sudah bekerja sama dengan kami: ${mk.join(", ")}.`:"Penanda lokasi akan muncul di peta ini setelah data pelanggan terverifikasi diisi. Peta bersifat ilustrasi.";
-let k=1,tx=0,ty=0,dr=null;const mg=$("#mg"),mp=$("#map");
-function ap(){tx=Math.min(0,Math.max(tx,920-920*k));ty=Math.min(0,Math.max(ty,360-360*k));mg.setAttribute("transform",`translate(${tx} ${ty}) scale(${k})`);document.querySelectorAll("#mk .dt").forEach(c=>c.setAttribute("r",4.5/k));document.querySelectorAll("#mk .pl").forEach(c=>c.setAttribute("r",9/k))}
-const z=f=>{const n=Math.min(4,Math.max(1,k*f));tx=460-(460-tx)*n/k;ty=180-(180-ty)*n/k;k=n;ap()};
-$("#zi").onclick=()=>z(1.5);$("#zo").onclick=()=>z(1/1.5);
-mp.addEventListener("pointerdown",e=>dr=[e.clientX,e.clientY]);
-addEventListener("pointermove",e=>{if(!dr)return;const f=920/mp.clientWidth;tx+=(e.clientX-dr[0])*f;ty+=(e.clientY-dr[1])*f;dr=[e.clientX,e.clientY];ap()});
-addEventListener("pointerup",()=>dr=null);
-$("#pl").innerHTML=Object.entries(MITRA).map(([g,l])=>`<h4>${g}</h4><div class="pgrid">`+(l.length?l.map(m=>`<figure class="lt"><img src="${m.logo}" alt="${m.nama}" loading="lazy"><figcaption>${m.nama}</figcaption></figure>`).join(""):[1,2,3].map(()=>`<div class="lt">Logo menyusul</div>`).join(""))+`</div>`).join("");
+/* ====== LOGO KAMPUS & EVENT: tambah di sini ([nama file, nama]) ====== */
+const MITRA=[["ibi_kkg.png","IBI KKG"],["isi_surakarta.png","ISI Surakarta"],["tel_u.png","Telkom University"],["uin_bdg.png","UIN Bandung"],["unpad.png","Unpad"],["unusia.png","UNUSIA"],["upi.png","UPI"]];
+$("#pl").innerHTML=MITRA.map(([f,n])=>`<figure class="lt"><img src="assets/logo%20univ/${f}" alt="${n}" loading="lazy"></figure>`).join("");
 (()=>{const bg=$(".bg"),lk=$(".links");bg.onclick=()=>{bg.setAttribute("aria-expanded",lk.classList.toggle("o"))};lk.addEventListener("click",e=>{if(e.target.tagName=="A"){lk.classList.remove("o");bg.setAttribute("aria-expanded","false")}});
-const els=[...document.querySelectorAll("#products .c,#stage,.ctl,#keunggulan .wrap>h2,.kg>div,#testimonials .wrap>*,#jangkauan .c,.mg>*,.ct .wrap>*,footer .fg>*,.mq")];
+const els=[...document.querySelectorAll("#products .c,#stage,.ctl,#keunggulan .wrap>h2,.kg>div,#testimonials .wrap>*,#kolaborasi .c,#pl,.many,.ct .wrap>*,footer .fg>*,.mq")];
 els.forEach(e=>e.classList.add("rv"));
 els.forEach(e=>{const sib=[...e.parentElement.children].filter(x=>x.classList.contains("rv"));e.style.setProperty("--d",(sib.indexOf(e)*.1)+"s")});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
 els.forEach(e=>io.observe(e))})();
 (()=>{const RM=matchMedia("(prefers-reduced-motion:reduce)").matches,Q=(a,c)=>document.querySelectorAll(a).forEach(e=>e.classList.add(c));
-Q("#stage","z");Q(".kg>div","p");Q("#testimonials .wrap>div","z");Q(".mg>:first-child","l");Q(".mg>:last-child","r");Q(".mq","f");Q(".ct .wrap>img","z");
+Q("#stage","z");Q(".kg>div","p");Q("#testimonials .wrap>div","z");Q(".mq","f");Q(".ct .wrap>img","z");
 document.querySelectorAll("h2").forEach(h=>{if(h.children.length)return;h.innerHTML=h.textContent.split(" ").map((w,i)=>`<span class="w" style="--i:${i}">${w.replace(/&/g,"&amp;").replace(/</g,"&lt;")}</span>`).join(" ")});
 document.querySelectorAll(".lt").forEach((e,i)=>e.style.setProperty("--n",i));
 const st=$("#stage");if(!RM){st.classList.add("pre");new MutationObserver((m,o)=>{if(st.classList.contains("in")){st.classList.remove("pre");o.disconnect()}}).observe(st,{attributes:true,attributeFilter:["class"]})}
@@ -290,6 +279,6 @@ if(y<300)links.forEach((a,i)=>a.classList.toggle("on",i==0));
 if(ma){rate=Math.min(6,rate+Math.abs(y-ly)/12);if(!tick)tick=requestAnimationFrame(dec)}ly=y}
 addEventListener("scroll",onS,{passive:true});onS();
 const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&scrollY>=300)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+x.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
-["products","keunggulan","testimonials","jangkauan","contact"].forEach(id=>so.observe(document.getElementById(id)));
+["products","keunggulan","testimonials","kolaborasi","contact"].forEach(id=>so.observe(document.getElementById(id)));
 })();
 </script></body></html>
