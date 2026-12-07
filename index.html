@@ -140,6 +140,10 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 @media(max-width:820px){.bg{display:block}.links.o{display:flex;flex-direction:column;gap:14px;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 20px;box-shadow:0 12px 24px rgba(90,16,39,.12)}}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1!important;transform:none!important}.hero .wrap>*,header{animation:none!important}.js #isl polygon{opacity:1!important}.js .rv .w,.js .lt{opacity:1!important;transform:none!important}.js h2::after{width:56px!important}.hero .wrap,.dot{translate:none!important}.hero .wrap{opacity:1!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.swg{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin:14px 0 20px}.swg.k{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.sw1{margin:0;border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:#fff}.sw1 img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--cream)}.swg.k img{aspect-ratio:19/10;object-fit:contain;background:#fff}
+.sw1 b{display:block;padding:8px 10px 0;font-size:13px;line-height:1.3}.sw1 span{display:block;padding:2px 10px 10px;font-size:12px;color:var(--mu)}.sw1 span.hg{color:var(--b1);font-weight:600}
+.szb{font-size:14px}#szb td,#szb th{padding:10px 4px}.szb thead th{font-size:11px;padding:8px 4px}
 </style><script>document.documentElement.className+=" js"</script></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="fR" color-interpolation-filters="sRGB"><feFlood flood-color="#5A1027"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="fW" color-interpolation-filters="sRGB"><feFlood flood-color="#FFFFFF"/><feComposite in2="SourceAlpha" operator="in"/></filter></defs></svg>
 <div id="pb" aria-hidden="true"></div>
@@ -198,8 +202,8 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 
 <div class="mo" id="sz"><div class="szp" role="dialog" aria-modal="true" aria-labelledby="szh"><button class="szx" id="szc" aria-label="Tutup">✕</button>
 <div class="szh" id="szh" role="heading" aria-level="2">Size Chart</div><div class="szt" id="szt"></div><div class="szi" id="szi"></div>
-<table class="szb"><thead><tr><th>Ukuran</th><th>Tinggi</th><th>Lebar</th><th>Panjang tangan</th></tr></thead><tbody id="szb"></tbody></table>
-<div class="szf"><span aria-hidden="true">→</span><p>Semua ukuran dalam sentimeter (cm).</p></div></div></div>
+<div style="overflow-x:auto"><table class="szb"><thead id="szth"></thead><tbody id="szb"></tbody></table></div>
+<div class="szf"><span aria-hidden="true">→</span><p id="szn">Semua ukuran dalam sentimeter (cm).</p></div></div></div>
 <div id="det" role="dialog" aria-modal="true" aria-label="Detail produk"><div class="wrap">
 <div class="top"><button class="btn o" id="bk">← Kembali</button><div><button class="ar" id="dp" aria-label="Produk sebelumnya">‹</button> <button class="ar" id="dn" aria-label="Produk berikutnya">›</button></div></div>
 <div class="dg"><div><div class="ph" id="di" style="aspect-ratio:1"></div><div class="th" id="dth"></div></div><div><h2 id="dt"></h2><p id="dd" class="sub" style="margin-bottom:24px"></p>
@@ -247,6 +251,13 @@ const Q=["12 – 30 pcs","31 – 50 pcs","50 – 100 pcs","> 100 pcs"],TH=["Juml
 const tv=(n,r)=>({n,head:TH,rows:Q.map((q,i)=>[q,...r[i]])});
 const GAL={};
 const UK=["Ukuran","S","M","L","XL","XXL"];
+const MJ=12,MK=2,ISW="assets/katalog/jersey/",JP=[["Atasan tangan pendek",50],["Atasan tangan panjang",60],["Setelan tangan pendek (atasan + celana pendek)",90],["Setelan tangan panjang (atasan panjang + celana pendek)",100]];
+const jt=(n,add,sw)=>({n,head:["Kategori","Harga"],rows:JP.map(([k,v])=>[k,v+add+MJ]),sw:sw.map(([f,a,b])=>[ISW+"bahan/"+f+".jpg",a,b])});
+const swh=a=>`<div class="swg">${a.map(([f,n,t])=>`<figure class="sw1"><img src="${f}" alt="${n}" loading="lazy" onerror="this.remove()"><b>${n}</b><span>${t}</span></figure>`).join("")}</div>`;
+const KR=[["01","O-Neck",0],["02","V-Neck Tengah",0],["03","V-Neck Silang",0],["04","V-Neck Rata",0],["05","Sanghai",0],["06","O-Neck Variasi",5],["07","V-Neck Variasi",5],["08","Sanghai Variasi",5],["09","Kerah Variasi",10],["10","Kerah Polo Kancing",15],["11","Sanghai Kancing",15],["12","Kerah Sleting",15],["13","Sanghai Sleting",15],["14","Kerah Tali",20],["15","Kupluk",10],["15","Kupluk Tali",15]],RB=[["rib-kerah","Rib Kerah",10],["rib-lengan","Rib Lengan",5]];
+const kc=([f,n,p])=>`<figure class="sw1"><img src="${ISW}kerah/${f}.jpg" alt="${n}" loading="lazy" onerror="this.remove()"><b>${n}</b><span class="${p?"hg":""}">${p?"+"+rp(p+MK):"Gratis"}</span></figure>`;
+const SZ=["XS","S","M","L","XL","2XL","3XL","4XL","5XL"],JB=[["Lebar celana",59,61,64,67,70,73,76,79,82],["Panjang celana",46,49,51,53,55,57,59,61,63]];
+const JU=[{n:"Oblong Dewasa",f:"ukuran-oblong.png",a:[["Panjang baju",65,67,70,72,75,77,79,81,83],["Lebar dada",46,48,49,53,54,56,58,60,62]]},{n:"Oblong Wanita",f:"ukuran-wanita.png",a:[["Panjang baju",63,67,70,73,76,79,82,85,88],["Lebar dada",42,44,47,50,53,56,59,62,65],["Lebar pinggul",46,48,51,54,57,60,63,66,69]]},{n:"Raglan Dewasa",f:"ukuran-raglan.png",a:[["Panjang baju",60,63,65,67,69,72,75,78,81],["Lebar dada",46,48,50,52,54,56,58,60,62]]}];
 const D={
 lanyard:{spek:[["Lanyard","88 cm × 2 cm"],["ID card","56 mm × 88 mm"],["Frame","Transparan (plastik atau acrylic)"],["Cetak","Full color 2 sisi"],["Bahan","Kain tissue grade A"],["Warna","Tajam, tidak mudah pudar"]],
  h:[{n:"Harga",head:["Jumlah","Paket Lanyard + ID Card","Lanyard saja","ID Card saja"],rows:[["1 – 10 pcs",21,14,6],["11 – 30 pcs",17,12.5,5.5],["31 – 50 pcs",15,11.5,5],["51 – 100 pcs",14,10.5,4.5],["> 100 pcs",13,9.5,4]]}],
@@ -255,9 +266,11 @@ tshirt:{spek:[["Bahan","Cotton Combed 24s atau 20s"],["Model","Regular Fit atau 
  h:[tv("Regular Fit CC 24s",[[55,73,80],[54,71,78],[53,69,76],[52,67,74]]),tv("Regular Fit CC 20s",[[60,76,85],[58,74,83],[57,72,81],[56,70,80]]),tv("Oversize Fit CC 24s",[[79,84,91],[77,82,89],[75,80,87],[73,78,85]]),tv("Oversize Fit CC 20s",[[82,87,94],[80,85,92],[78,83,90],[76,81,89]])],
  cat:["Sablon DTF: 1 bagian, ukuran A3, bebas warna.","Sablon plastisol: 1 bagian, ukuran A3, 2 warna.","Penambahan titik sablon dikenakan biaya tambahan.","Penambahan warna sablon plastisol dikenakan biaya tambahan.","Harga hanya patokan — hubungi admin untuk harga spesial."],
  uk:[{n:"Regular Fit",r:[["Tinggi","68","71","74","76","79"],["Lebar","48","50","53","55","57"],["Panjang tangan","20","21","22","23","24"]]},{n:"Oversize Fit",r:[["Tinggi","68","70","73","76","79"],["Lebar","53","56","60","63","66"],["Panjang tangan","23","24","25","26","27"]]}]},
-jersey:{spek:[["Cetak","Full print"],["Paket","Atasan, celana, atau fullpack"],["Lengan panjang","Ada penyesuaian harga"],["Daftar harga mulai dari","12 pcs"]],
- h:[{n:"Harga",head:["Jumlah","Atasan","Celana","Fullpack"],rows:[[Q[0],92,44,134],[Q[1],90,42,132],[Q[2],88,40,130],[Q[3],86,38,128]]}],
- cat:["Jersey full print.","Jersey lengan panjang ada penyesuaian harga.","Harga hanya patokan — hubungi admin untuk harga spesial."]},
+jersey:{spek:[["Cetak","Full print"],["Bahan","Milano, Brazil, Puma, YNY, Adidas, Emboss, Microcool, Dropnidle, Jacquard"],["Paket","Atasan atau setelan (tangan pendek / panjang)"],["Model","Oblong, oblong wanita, raglan"],["Ukuran","XS – 5XL"],["Kerah","16 pilihan, 5 di antaranya gratis"]],
+ h:[jt("130 GSM",0,[["130-milano","Milano","130 gsm"],["130-brazil","Brazil","130 gsm"]]),jt("170 GSM",15,[["170-milano","Milano","170 gsm"],["170-brazil","Brazil","170 gsm"],["170-puma","Puma","170 gsm"],["170-yny","YNY","180–190 gsm"],["170-adidas","Adidas","130 gsm"]]),jt("Premium",25,[["prem-straw","Embosh Straw","170–180 gsm"],["prem-topo","Embosh Topo","170–180 gsm"],["prem-dropnidle","Dropnidle","190–200 gsm"],["prem-microcool","Microcool","90–100 gsm"],["prem-timnas2025","Embosh Timnas 2025","170–180 gsm"],["prem-timnas2026","Embosh Timnas 2026","170–180 gsm"]]),jt("Jacquard",35,[["jac-doodle","Jacquard Doodle","180–190 gsm"],["jac-leaf","Jacquard Leaf","180–190 gsm"],["jac-stamford","Jacquard Stamford","180–190 gsm"],["jac-triangle","Jacquard Triangle","180–190 gsm"]])],
+ cat:["Harga di atas sudah termasuk kerah standar (O-Neck, V-Neck, Sanghai).","Ukuran di atas XL ada tambahan harga, lihat tabel di bawah.","Harga hanya patokan — hubungi admin untuk harga spesial."],
+ ex:()=>`<h3 class="dh" style="margin-top:36px">Tambahan Ukuran Besar</h3>${tbl(["Ukuran","XS – XL","2XL","3XL","4XL","5XL"],[["Tambahan harga","Standar",...[1,2,3,4].map(k=>"+"+rp(k*5))]])}<h3 class="dh" style="margin-top:36px">Pilihan Kerah</h3><p class="sub" style="margin:0">Kerah standar gratis. Pilihan lain ditambahkan ke harga jersey.</p><div class="swg k">${KR.map(kc).join("")}</div><h3 class="dh" style="margin-top:12px">Upgrade Rib</h3><div class="swg k">${RB.map(kc).join("")}</div>`,
+ uk:JU},
 banner:{spek:[["Jenis","Paket X-Banner dan banner backdrop"],["Harga banner & backdrop","Dihitung per meter persegi (m²)"]],
  h:[{n:"Harga",head:["Produk","Harga"],rows:[["Paket X-Banner","Rp75.000"],["Banner & backdrop (per m²)","Rp20.000 / m²"]]}],
  cat:["Paket X-Banner: harga per paket.","Banner backdrop dan banner lainnya: Rp20.000 per meter persegi.","Hubungi admin untuk hitung total sesuai ukuran yang kamu butuhkan."]},
@@ -265,24 +278,30 @@ stiker:{spek:[["Ukuran","A3"],["Bahan","Kromo atau Vinyl"],["Jenis potongan","Di
  h:[{n:"Die Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",13],["Stiker A3 Vinyl",18]]},{n:"Kiss Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",10],["Stiker A3 Vinyl",15.5]]}],
  cat:["Die Cut: stiker dipotong mengikuti bentuk desain.","Kiss Cut: hanya lapisan stiker yang dipotong, lapisan alas (backing) tetap utuh."]}};
 function tbl(h,rows){return `<div style="overflow-x:auto"><table class="tb"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${typeof c=="number"&&i>0?rp(c):c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
-function rend(s){const d=D[s];$("#dsz").innerHTML=d.uk?`<button class="btn o" id="bsz">Lihat Panduan Ukuran</button>`:"";if(d.uk)$("#bsz").onclick=openSz;const nm=P.find(p=>p[0]==s)[1],g=GAL[s]||[[IMG[s],nm]],im=(f,a)=>$("#di").innerHTML=`<span>Foto ${nm}</span><img src="${KI}${f}" alt="${a}" onerror="this.remove()">`;im(g[0][0],g[0][1]);
+function rend(s){const d=D[s];$("#dsz").innerHTML=d.uk?`<button class="btn o" id="bsz">Lihat Panduan Ukuran</button>`:"";if(d.uk)$("#bsz").onclick=()=>openSz(s);const nm=P.find(p=>p[0]==s)[1],g=GAL[s]||[[IMG[s],nm]],im=(f,a)=>$("#di").innerHTML=`<span>Foto ${nm}</span><img src="${KI}${f}" alt="${a}" onerror="this.remove()">`;im(g[0][0],g[0][1]);
 $("#dth").innerHTML=g.length>1?g.map((x,i)=>`<button class="${i?"":"on"}" data-f="${x[0]}" data-a="${x[1]}" aria-label="${x[1]}"><img src="${KI}${x[0]}" alt="${x[1]}" loading="lazy"></button>`).join(""):"";
 $("#dth").querySelectorAll("button").forEach(b=>b.onclick=()=>{im(b.dataset.f,b.dataset.a);$("#dth").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b))});$("#ds").innerHTML=d.spek.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("");
 let h=`<h3 class="dh" style="margin-top:36px">Daftar Harga</h3>`;
 if(!d.h)h+=`<p class="sub" style="margin:0">Daftar harga segera menyusul. Hubungi kami via WhatsApp untuk penawaran.</p>`;
 else{if(d.h.length>1)h+=`<div class="tabs" role="tablist">${d.h.map((t,i)=>`<button role="tab" data-t="${i}" class="${i?"":"on"}">${t.n}</button>`).join("")}</div>`;
-h+=`<div id="tw"></div><ul class="nt">${d.cat.map(x=>`<li>${x}</li>`).join("")}</ul>`}
+h+=`<div id="tw"></div><ul class="nt">${d.cat.map(x=>`<li>${x}</li>`).join("")}</ul>${d.ex?d.ex():""}`}
 
 $("#dx").innerHTML=h;
-if(d.h){const sh=i=>$("#tw").innerHTML=tbl(d.h[i].head,d.h[i].rows);sh(0);
+if(d.h){const sh=i=>$("#tw").innerHTML=(d.h[i].sw?swh(d.h[i].sw):"")+tbl(d.h[i].head,d.h[i].rows);sh(0);
 $("#dx").querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{sh(+b.dataset.t);$("#dx").querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x==b))})}}
 let szLast=null;
-function szr(i){const u=D.tshirt.uk[i],S=["S","M","L","XL","XXL"],F=["regular_fit.png","oversize_fit.png"];
+function szr(i){$("#szth").innerHTML="<tr><th>Ukuran</th><th>Tinggi</th><th>Lebar</th><th>Panjang tangan</th></tr>";$("#szn").textContent="Semua ukuran dalam sentimeter (cm).";const u=D.tshirt.uk[i],S=["S","M","L","XL","XXL"],F=["regular_fit.png","oversize_fit.png"];
 $("#szt").innerHTML=D.tshirt.uk.map((x,j)=>`<button class="${j==i?"on":""}" data-i="${j}">${x.n}</button>`).join("");
 $("#szi").innerHTML=`<img src="${KI}${F[i]}" alt="Ilustrasi ${u.n}" onerror="this.remove()">`;
 $("#szb").innerHTML=S.map((z,k)=>`<tr><th scope="row">${z}</th><td>${u.r[0][k+1]}</td><td>${u.r[1][k+1]}</td><td>${u.r[2][k+1]}</td></tr>`).join("");
 $("#szt").querySelectorAll("button").forEach(b=>b.onclick=()=>szr(+b.dataset.i))}
-function openSz(){szLast=document.activeElement;szr(0);$("#sz").classList.add("o");$("#szc").focus()}
+function szj(i){const u=JU[i],cs=[...u.a,...JB];$("#szt").innerHTML=JU.map((x,j)=>`<button class="${j==i?"on":""}" data-i="${j}">${x.n}</button>`).join("");
+$("#szi").innerHTML=`<img src="${ISW}${u.f}" alt="Ilustrasi ${u.n}" onerror="this.remove()">`;
+$("#szth").innerHTML=`<tr><th>Ukuran</th>${cs.map(c=>`<th>${c[0]}</th>`).join("")}<th>Tambah harga</th></tr>`;
+$("#szb").innerHTML=SZ.map((z,k)=>`<tr><th scope="row">${z}</th>${cs.map(c=>`<td>${c[k+1]}</td>`).join("")}<td>${k>4?"+"+rp((k-4)*5):"–"}</td></tr>`).join("");
+$("#szn").textContent="Ukuran dalam cm. Toleransi 2–3 cm, sesuai baju jadi.";
+$("#szt").querySelectorAll("button").forEach(b=>b.onclick=()=>szj(+b.dataset.i))}
+function openSz(k){szLast=document.activeElement;k=="jersey"?szj(0):szr(0);$("#sz").classList.add("o");$("#szc").focus()}
 function closeSz(){$("#sz").classList.remove("o");if(szLast&&szLast.focus)szLast.focus()}
 $("#szc").onclick=closeSz;$("#sz").addEventListener("click",e=>{if(e.target.id=="sz")closeSz()});
 addEventListener("keydown",e=>{if(e.key=="Escape"&&$("#sz").classList.contains("o")){e.stopImmediatePropagation();closeSz()}},true);
