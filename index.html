@@ -265,7 +265,7 @@ const Q=["12 – 30 pcs","31 – 50 pcs","50 – 100 pcs","> 100 pcs"],TH=["Juml
 const tv=(n,r)=>({n,head:TH,rows:Q.map((q,i)=>[q,...r[i]])});
 const GAL={};
 const UK=["Ukuran","S","M","L","XL","XXL"];
-const MJ=12,MK=2,ISW="assets/katalog/jersey/",JP=[["Atasan tangan pendek",50],["Atasan tangan panjang",60],["Setelan tangan pendek (atasan + celana pendek)",90],["Setelan tangan panjang (atasan panjang + celana pendek)",100]];
+const MJ=15,MK=2,ISW="assets/katalog/jersey/",JP=[["Atasan tangan pendek",50],["Atasan tangan panjang",60],["Setelan tangan pendek (atasan + celana pendek)",90],["Setelan tangan panjang (atasan panjang + celana pendek)",100]];
 const jt=(n,add,sw)=>({n,head:["Kategori","Harga"],rows:JP.map(([k,v])=>[k,v+add+MJ]),sw:sw.map(([f,a,b])=>[ISW+"bahan/"+f+".jpg",a,b])});
 const swh=a=>`<div class="swg">${a.map(([f,n,t])=>`<figure class="sw1"><img src="${f}" alt="${n}" loading="lazy" onerror="this.remove()"><b>${n}</b><span>${t}</span></figure>`).join("")}</div>`;
 const KR=[["01","O-Neck",0],["02","V-Neck Tengah",0],["03","V-Neck Silang",0],["04","V-Neck Rata",0],["05","Sanghai",0],["06","O-Neck Variasi",5],["07","V-Neck Variasi",5],["08","Sanghai Variasi",5],["09","Kerah Variasi",10],["10","Kerah Polo Kancing",15],["11","Sanghai Kancing",15],["12","Kerah Sleting",15],["13","Sanghai Sleting",15],["14","Kerah Tali",20],["15","Kupluk",10],["15","Kupluk Tali",15]],RB=[["rib-kerah","Rib Kerah",10],["rib-lengan","Rib Lengan",5]];
@@ -283,7 +283,7 @@ tshirt:{spek:[["Bahan","Cotton Combed 24s atau 20s"],["Model","Regular Fit atau 
 jersey:{spek:[["Cetak","Full print"],["Bahan","Milano, Brazil, Puma, YNY, Adidas, Emboss, Microcool, Dropnidle, Jacquard"],["Paket","Atasan atau setelan (tangan pendek / panjang)"],["Model","Oblong, oblong wanita, raglan"],["Ukuran","XS – 5XL"],["Kerah","16 pilihan, 5 di antaranya gratis"]],
  h:[jt("130 GSM",0,[["130-milano","Milano","130 gsm"],["130-brazil","Brazil","130 gsm"]]),jt("170 GSM",15,[["170-milano","Milano","170 gsm"],["170-brazil","Brazil","170 gsm"],["170-puma","Puma","170 gsm"],["170-yny","YNY","180–190 gsm"],["170-adidas","Adidas","130 gsm"]]),jt("Premium",25,[["prem-straw","Embosh Straw","170–180 gsm"],["prem-topo","Embosh Topo","170–180 gsm"],["prem-dropnidle","Dropnidle","190–200 gsm"],["prem-microcool","Microcool","90–100 gsm"],["prem-timnas2025","Embosh Timnas 2025","170–180 gsm"],["prem-timnas2026","Embosh Timnas 2026","170–180 gsm"]]),jt("Jacquard",35,[["jac-doodle","Jacquard Doodle","180–190 gsm"],["jac-leaf","Jacquard Leaf","180–190 gsm"],["jac-stamford","Jacquard Stamford","180–190 gsm"],["jac-triangle","Jacquard Triangle","180–190 gsm"]])],
  cat:["Harga di atas sudah termasuk kerah standar (O-Neck, V-Neck, Sanghai).","Ukuran di atas XL ada tambahan harga, lihat tabel di bawah.","Harga hanya patokan — hubungi admin untuk harga spesial."],
- ex:()=>`<h3 class="dh" style="margin-top:36px">Tambahan Ukuran Besar</h3>${tbl(["Ukuran","XS – XL","2XL","3XL","4XL","5XL"],[["Tambahan harga","Standar",...[1,2,3,4].map(k=>"+"+rp(k*5))]])}<h3 class="dh" style="margin-top:36px">Pilihan Kerah</h3><p class="sub" style="margin:0">Kerah standar gratis. Pilihan lain ditambahkan ke harga jersey.</p><div class="swg k">${KR.map(kc).join("")}</div><h3 class="dh" style="margin-top:12px">Upgrade Rib</h3><div class="swg k">${RB.map(kc).join("")}</div>`,
+ ex:()=>`<h3 class="dh" style="margin-top:36px">Tambahan Ukuran Besar</h3>${tbl(["Ukuran","XS – XL","2XL","3XL","4XL","5XL"],[["Tambahan harga","Standar",...[1,2,3,4].map(k=>"+"+rp(k*7))]])}<h3 class="dh" style="margin-top:36px">Pilihan Kerah</h3><p class="sub" style="margin:0">Kerah standar gratis. Pilihan lain ditambahkan ke harga jersey.</p><div class="swg k">${KR.map(kc).join("")}</div><h3 class="dh" style="margin-top:12px">Upgrade Rib</h3><div class="swg k">${RB.map(kc).join("")}</div>`,
  uk:JU},
 banner:{spek:[["Jenis","Paket X-Banner dan banner backdrop"],["Harga banner & backdrop","Dihitung per meter persegi (m²)"]],
  h:[{n:"Harga",head:["Produk","Harga"],rows:[["Paket X-Banner","Rp75.000"],["Banner & backdrop (per m²)","Rp20.000 / m²"]]}],
@@ -312,7 +312,7 @@ $("#szt").querySelectorAll("button").forEach(b=>b.onclick=()=>szr(+b.dataset.i))
 function szj(i){const u=JU[i],cs=[...u.a,...JB];$("#szt").innerHTML=JU.map((x,j)=>`<button class="${j==i?"on":""}" data-i="${j}">${x.n}</button>`).join("");
 $("#szi").innerHTML=`<img src="${ISW}${u.f}" alt="Ilustrasi ${u.n}" onerror="this.remove()">`;
 $("#szth").innerHTML=`<tr><th>Ukuran</th>${cs.map(c=>`<th>${c[0]}</th>`).join("")}<th>Tambah harga</th></tr>`;
-$("#szb").innerHTML=SZ.map((z,k)=>`<tr><th scope="row">${z}</th>${cs.map(c=>`<td>${c[k+1]}</td>`).join("")}<td>${k>4?"+"+rp((k-4)*5):"–"}</td></tr>`).join("");
+$("#szb").innerHTML=SZ.map((z,k)=>`<tr><th scope="row">${z}</th>${cs.map(c=>`<td>${c[k+1]}</td>`).join("")}<td>${k>4?"+"+rp((k-4)*7):"–"}</td></tr>`).join("");
 $("#szn").textContent="Ukuran dalam cm. Toleransi 2–3 cm, sesuai baju jadi.";
 $("#szt").querySelectorAll("button").forEach(b=>b.onclick=()=>szj(+b.dataset.i))}
 function openSz(k){szLast=document.activeElement;k=="jersey"?szj(0):szr(0);$("#sz").classList.add("o");$("#szc").focus()}
