@@ -144,7 +144,7 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 .sw1{margin:0;border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:#fff}.sw1 img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--cream)}.swg.k img{aspect-ratio:19/10;object-fit:contain;background:#fff}
 .sw1 b{display:block;padding:8px 10px 0;font-size:13px;line-height:1.3}.sw1 span{display:block;padding:2px 10px 10px;font-size:12px;color:var(--mu)}.sw1 span.hg{color:var(--b1);font-weight:600}
 .szb{font-size:14px}#szb td,#szb th{padding:10px 4px}.szb thead th{font-size:11px;padding:8px 4px}
-.tg{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:900px;margin:0 auto}
+.tg{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:900px;margin:0 auto}.tl{flex:0 0 calc(25% - 12px)}.sh4{margin:22px 0 8px;font-size:16px;color:var(--b1)}
 .tl{appearance:none;font:inherit;color:inherit;cursor:pointer;background:#fff;border:1.5px solid var(--ln);border-radius:18px;padding:20px 8px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;transition:border-color .2s,background .2s,transform .2s}
 .tl:hover{border-color:var(--b2);transform:translateY(-3px)}
 .tl i{width:76px;height:76px;border-radius:16px;background:#fff;border:1px solid var(--ln);display:grid;place-items:center;transition:background .2s}
@@ -154,8 +154,8 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 .tw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease;max-width:900px;margin:0 auto}.tw.o{grid-template-rows:1fr}.tw>div{overflow:hidden}
 .tp{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;border:1.5px solid var(--b1);border-radius:24px;padding:20px;background:#fff;text-align:left}
 .tp h3{margin:0 0 6px;font-size:26px}.tp p{margin:0 0 14px;color:var(--mu)}.tp ul{margin:0 0 20px}
-@media(max-width:760px){.tg{grid-template-columns:repeat(3,1fr);gap:12px}.tp{grid-template-columns:1fr;gap:16px}}
-@media(max-width:420px){.tg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.tg{gap:12px}.tl{flex-basis:calc(33.333% - 8px)}.tp{grid-template-columns:1fr;gap:16px}}
+@media(max-width:420px){.tl{flex-basis:calc(50% - 6px)}}
 </style><script>document.documentElement.className+=" js"</script></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="fR" color-interpolation-filters="sRGB"><feFlood flood-color="#5A1027"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="fW" color-interpolation-filters="sRGB"><feFlood flood-color="#FFFFFF"/><feComposite in2="SourceAlpha" operator="in"/></filter></defs></svg>
 <div id="pb" aria-hidden="true"></div>
@@ -210,7 +210,7 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 <footer><div class="wrap fg">
 <div><a class="logo" href="#top" aria-label="Ada Kita"><img class="lg" src="assets/images/Logo.png" alt="Ada Kita" width="100"></a><p>Partner merchandise untuk organisasi, kepanitiaan, dan komunitas.</p></div>
 <div><h4>Navigasi</h4><a href="#top">Beranda</a><a href="#products">Produk</a><a href="#keunggulan">Keunggulan</a><a href="#kolaborasi">Partner</a><a href="#contact">Kontak</a></div>
-<div><h4>Produk</h4><a href="#lanyard">Lanyard + ID Card</a><a href="#tshirt">T-Shirt</a><a href="#jersey">Jersey</a><a href="#banner">Banner</a><a href="#stiker">Stiker</a></div>
+<div><h4>Produk</h4><a href="#lanyard">Lanyard + ID Card</a><a href="#tshirt">T-Shirt</a><a href="#jersey">Jersey</a><a href="#banner">Banner</a><a href="#stiker">Stiker</a><a href="#ganci">Gantungan Akrilik</a><a href="#pin">Pin</a></div>
 <div><h4>Kontak</h4><a href="https://wa.me/62895390088080" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/aada.kita" target="_blank" rel="noopener">Instagram</a><a href="mailto:aaadakita@gmail.com">aaadakita@gmail.com</a><a>Indonesia</a></div>
 </div><div class="wrap" style="margin-top:28px">© 2026 Ada Kita</div></footer>
 
@@ -225,12 +225,15 @@ h2::after{content:"";display:block;height:3px;width:56px;margin:14px auto 0;back
 <div class="acts"><a class="btn" id="dw" target="_blank" rel="noopener">Pesan via WhatsApp</a><span id="dsz"></span></div></div><div id="dx"></div></div></div></div>
 
 <script>
-const P=[["lanyard","Lanyard + ID Card","Tali lanyard dan ID card kustom untuk panitia dan peserta."],["tshirt","T-Shirt","Kaos kustom untuk kepanitiaan, komunitas, dan acara."],["jersey","Jersey","Jersey kustom dengan desain sesuai identitas tim Anda."],["banner","Banner","Paket X-Banner dan banner backdrop untuk acara, booth, dan promosi."],["stiker","Stiker","Stiker kustom untuk branding dan merchandise."]];
+const P=[["lanyard","Lanyard + ID Card","Tali lanyard dan ID card kustom untuk panitia dan peserta."],["tshirt","T-Shirt","Kaos kustom untuk kepanitiaan, komunitas, dan acara."],["jersey","Jersey","Jersey kustom dengan desain sesuai identitas tim Anda."],["banner","Banner","Paket X-Banner dan banner backdrop untuk acara, booth, dan promosi."],["stiker","Stiker","Stiker kustom untuk branding dan merchandise."],["ganci","Gantungan Akrilik","Gantungan kunci akrilik kustom 1 sisi atau 2 sisi, berbagai ukuran dan jenis gantungan."],["pin","Pin","Pin dan ganci pin kustom untuk merchandise, komunitas, dan acara."]];
 const N=P.length,$=s=>document.querySelector(s),WA="https://wa.me/62895390088080?text=";
 let c=0;const st=$("#stage"),pg=$("#pg");
 $("#mq").innerHTML=[...P,...P,...P,...P].map(p=>`<span>${p[1]}</span><span class="sp">•</span>`).join("");
 document.querySelectorAll(".wa").forEach(a=>a.href=WA+encodeURIComponent(a.dataset.m));
-const KI="assets/katalog/",IMG={lanyard:"lanyard.jpg",tshirt:"tshirt.png",jersey:"jersey.png",banner:"banner.jpg",stiker:"stiker.png"};
+const KI="assets/katalog/",IMG={lanyard:"lanyard.jpg",tshirt:"tshirt.png",jersey:"jersey.png",banner:"banner.jpg",stiker:"stiker.png",ganci:"ganci_akrilik",pin:"pin"};
+const EXI=["jpg","png","jpeg","webp"],OPS={ganci_akrilik:"51% 50%"};
+const pic=(f,a)=>{const b=/\./.test(f)?"":KI+f;return `<img src="${b?b+".jpg":KI+f}" ${b?`data-b="${b}" style="object-fit:cover;object-position:${OPS[f]||"50% 50%"}"`:""} alt="${a}" onerror="ixErr(this)">`};
+function ixErr(im){const b=im.dataset.b,k=+(im.dataset.k||0);if(b&&k<EXI.length-1){im.dataset.k=k+1;im.src=b+"."+EXI[k+1]}else im.remove()}
 st.innerHTML=P.map((p,i)=>`<article class="card" data-i="${i}" tabindex="0" aria-label="${p[1]}"><div class="ph"><span>Foto ${p[1]}</span><img src="${KI}${IMG[p[0]]}" alt="${p[1]}" loading="lazy" decoding="async" onerror="this.remove()"></div><h3>${p[1]}</h3><p>${p[2]}</p><button class="btn" data-d="${i}">Lihat Detail</button></article>`).join("");
 pg.innerHTML=P.map((p,i)=>`<button data-i="${i}" aria-label="${p[1]}"></button>`).join("");
 const cards=[...st.children],dots=[...pg.children];
@@ -272,6 +275,8 @@ const KR=[["01","O-Neck",0],["02","V-Neck Tengah",0],["03","V-Neck Silang",0],["
 const kc=([f,n,p])=>`<figure class="sw1"><img src="${ISW}kerah/${f}.jpg" alt="${n}" loading="lazy" onerror="this.remove()"><b>${n}</b><span class="${p?"hg":""}">${p?"+"+rp(p+MK):"Gratis"}</span></figure>`;
 const SZ=["XS","S","M","L","XL","2XL","3XL","4XL","5XL"],JB=[["Lebar celana",59,61,64,67,70,73,76,79,82],["Panjang celana",46,49,51,53,55,57,59,61,63]];
 const JU=[{n:"Oblong Dewasa",f:"ukuran-oblong.png",a:[["Panjang baju",65,67,70,72,75,77,79,81,83],["Lebar dada",46,48,49,53,54,56,58,60,62]]},{n:"Oblong Wanita",f:"ukuran-wanita.png",a:[["Panjang baju",63,67,70,73,76,79,82,85,88],["Lebar dada",42,44,47,50,53,56,59,62,65],["Lebar pinggul",46,48,51,54,57,60,63,66,69]]},{n:"Raglan Dewasa",f:"ukuran-raglan.png",a:[["Panjang baju",60,63,65,67,69,72,75,78,81],["Lebar dada",46,48,50,52,54,56,58,60,62]]}];
+const GS=["2×2 cm","3×3 cm","4×4 cm","5×5 cm","3×4 cm","3×5 cm","4×5 cm","4×6 cm"],GK=2,GH=[["Tanpa gantungan",[2000,2700,4300,5900,3100,4000,5500,6500],[2100,3700,5900,8000,4300,5500,7000,8000]],["Ring joint putar",[2500,3200,4800,6400,3600,4500,6000,7000],[3200,4200,6400,8500,4800,6000,7500,8500]],["Ball chain",[2300,3000,4600,6200,3400,4300,5800,6800],[3000,4000,6200,8300,4600,5800,7300,8300]],["Capit udang rantai",[2800,3500,5100,6700,3900,4800,6300,7300],[3500,4500,6400,8800,5100,6300,7800,8800]],["Hook kew joint putar",[3100,3800,5400,7000,4200,5100,6600,7600],[3800,4800,7000,9100,5400,6600,8100,9100]],["Tongkat joint putar",[3100,3800,5400,7000,4200,5100,6600,7600],[3800,4800,7000,9100,5400,6600,8100,9100]]];
+const gt=k=>GH.map(g=>[g[0],...g[k].map(v=>v/1000+GK)]);
 const D={
 lanyard:{spek:[["Lanyard","88 cm × 2 cm"],["ID card","56 mm × 88 mm"],["Frame","Transparan (plastik atau acrylic)"],["Cetak","Full color 2 sisi"],["Bahan","Kain tissue grade A"],["Warna","Tajam, tidak mudah pudar"]],
  h:[{n:"Harga",head:["Jumlah","Paket Lanyard + ID Card","Lanyard saja","ID Card saja"],rows:[["1 – 10 pcs",21,14,6],["11 – 30 pcs",17,12.5,5.5],["31 – 50 pcs",15,11.5,5],["51 – 100 pcs",14,10.5,4.5],["> 100 pcs",13,9.5,4]]}],
@@ -290,9 +295,15 @@ banner:{spek:[["Jenis","Paket X-Banner dan banner backdrop"],["Harga banner & ba
  cat:["Paket X-Banner: harga per paket.","Banner backdrop dan banner lainnya: Rp20.000 per meter persegi.","Hubungi admin untuk hitung total sesuai ukuran yang kamu butuhkan."]},
 stiker:{spek:[["Ukuran","A3"],["Bahan","Kromo atau Vinyl"],["Jenis potongan","Die Cut atau Kiss Cut"]],
  h:[{n:"Die Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",13],["Stiker A3 Vinyl",18]]},{n:"Kiss Cut",head:["Jenis stiker","Harga"],rows:[["Stiker A3 Kromo",10],["Stiker A3 Vinyl",15.5]]}],
- cat:["Die Cut: stiker dipotong mengikuti bentuk desain.","Kiss Cut: hanya lapisan stiker yang dipotong, lapisan alas (backing) tetap utuh."]}};
+ cat:["Die Cut: stiker dipotong mengikuti bentuk desain.","Kiss Cut: hanya lapisan stiker yang dipotong, lapisan alas (backing) tetap utuh."]},
+ganci:{spek:[["Bahan","Akrilik"],["Cetak","1 sisi atau 2 sisi"],["Ukuran","2×2 cm hingga 4×6 cm"],["Gantungan","Tanpa gantungan, ring joint putar, ball chain, capit udang rantai, hook kew joint putar, atau tongkat joint putar"]],
+ h:[{n:"Harga",head:["Jenis gantungan",...GS],rows:gt(1),t1:"Cetak 1 sisi",t2:["Cetak 2 sisi",["Jenis gantungan",...GS],gt(2)]}],
+ cat:["Harga per pcs, sesuai jenis gantungan dan ukuran.","Geser tabel ke samping untuk melihat semua ukuran.","Harga hanya patokan — hubungi admin untuk harga spesial."]},
+pin:{spek:[["Ukuran","4.4 cm dan 5.8 cm"],["Varian","Pin atau ganci pin"],["Minimal order","40 pcs (ukuran 4.4) atau 24 pcs (ukuran 5.8)"]],
+ h:[{n:"Harga",head:["Produk","Harga / pcs","Min. order"],rows:[["Pin 4.4",3.6,"40 pcs"],["Pin 5.8",4.5,"24 pcs"],["Ganci Pin 4.4",4.5,"40 pcs"],["Ganci Pin 5.8",5.1,"24 pcs"]]}],
+ cat:["Harga per pcs, sesuai ukuran dan jumlah minimal order.","Harga hanya patokan — hubungi admin untuk harga spesial."]}};
 function tbl(h,rows){return `<div style="overflow-x:auto"><table class="tb"><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${typeof c=="number"&&i>0?rp(c):c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
-function rend(s){const d=D[s];$("#dsz").innerHTML=d.uk?`<button class="btn o" id="bsz">Lihat Panduan Ukuran</button>`:"";if(d.uk)$("#bsz").onclick=()=>openSz(s);const nm=P.find(p=>p[0]==s)[1],g=GAL[s]||[[IMG[s],nm]],im=(f,a)=>$("#di").innerHTML=`<span>Foto ${nm}</span><img src="${KI}${f}" alt="${a}" onerror="this.remove()">`;im(g[0][0],g[0][1]);
+function rend(s){const d=D[s];$("#dsz").innerHTML=d.uk?`<button class="btn o" id="bsz">Lihat Panduan Ukuran</button>`:"";if(d.uk)$("#bsz").onclick=()=>openSz(s);const nm=P.find(p=>p[0]==s)[1],g=GAL[s]||[[IMG[s],nm]],im=(f,a)=>$("#di").innerHTML=`<span>Foto ${nm}</span>${pic(f,a)}`;im(g[0][0],g[0][1]);
 $("#dth").innerHTML=g.length>1?g.map((x,i)=>`<button class="${i?"":"on"}" data-f="${x[0]}" data-a="${x[1]}" aria-label="${x[1]}"><img src="${KI}${x[0]}" alt="${x[1]}" loading="lazy"></button>`).join(""):"";
 $("#dth").querySelectorAll("button").forEach(b=>b.onclick=()=>{im(b.dataset.f,b.dataset.a);$("#dth").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x==b))});$("#ds").innerHTML=d.spek.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("");
 let h=`<h3 class="dh" style="margin-top:36px">Daftar Harga</h3>`;
@@ -301,7 +312,7 @@ else{if(d.h.length>1)h+=`<div class="tabs" role="tablist">${d.h.map((t,i)=>`<but
 h+=`<div id="tw"></div><ul class="nt">${d.cat.map(x=>`<li>${x}</li>`).join("")}</ul>${d.ex?d.ex():""}`}
 
 $("#dx").innerHTML=h;
-if(d.h){const sh=i=>$("#tw").innerHTML=(d.h[i].sw?swh(d.h[i].sw):"")+tbl(d.h[i].head,d.h[i].rows);sh(0);
+if(d.h){const sh=i=>{const t=d.h[i];$("#tw").innerHTML=(t.sw?swh(t.sw):"")+(t.t1?`<h4 class="sh4">${t.t1}</h4>`:"")+tbl(t.head,t.rows)+(t.t2?`<h4 class="sh4">${t.t2[0]}</h4>`+tbl(t.t2[1],t.t2[2]):"")};sh(0);
 $("#dx").querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{sh(+b.dataset.t);$("#dx").querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x==b))})}}
 let szLast=null;
 function szr(i){$("#szth").innerHTML="<tr><th>Ukuran</th><th>Tinggi</th><th>Lebar</th><th>Panjang tangan</th></tr>";$("#szn").textContent="Semua ukuran dalam sentimeter (cm).";const u=D.tshirt.uk[i],S=["S","M","L","XL","XXL"],F=["regular_fit.png","oversize_fit.png"];
@@ -321,12 +332,13 @@ $("#szc").onclick=closeSz;$("#sz").addEventListener("click",e=>{if(e.target.id==
 addEventListener("keydown",e=>{if(e.key=="Escape"&&$("#sz").classList.contains("o")){e.stopImmediatePropagation();closeSz()}},true);
 const IC={lanyard:'<svg viewBox="0 0 24 24"><path d="M8 2l4 8 4-8"/><rect x="7" y="12" width="10" height="9" rx="2"/><circle cx="12" cy="16" r="1.5"/></svg>',tshirt:'<svg viewBox="0 0 24 24"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg>',jersey:'<svg viewBox="0 0 24 24"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3-4 3z"/><path d="M12 6v15"/></svg>',banner:'<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="12" rx="1"/><path d="M12 15v6M8 21h8"/></svg>',stiker:'<svg viewBox="0 0 24 24"><path d="M5 4h14v10l-5 6H5z"/><path d="M19 14h-5v6"/></svg>'};
 /* ikon produk: assets/images/<nama file>; ekstensi dicoba otomatis (png, svg, webp, jpg), kalau tidak ada tampil ikon bawaan */
-const ICO={lanyard:"lanyard idcard",tshirt:"t shirt",jersey:"jersey",banner:"banner",stiker:"stiker"},EXT=["png","svg","webp","jpg"];
+IC.ganci='<svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v3"/><rect x="7" y="10" width="10" height="11" rx="2"/></svg>';IC.pin='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg>';
+const ICO={lanyard:"lanyard idcard",tshirt:"t shirt",jersey:"jersey",banner:"banner",stiker:"stiker",ganci:"ganci_akrilik",pin:"pin"},EXT=["png","svg","webp","jpg"];
 function icErr(im){const k=+(im.dataset.k||0);if(k<EXT.length-1){im.dataset.k=k+1;im.src=im.dataset.b+"."+EXT[k+1]}else im.outerHTML=IC[im.dataset.id]}
 const tg=$("#tg"),tw=$("#tw0"),tp=$("#tp");let ta=-1;
 tg.innerHTML=P.map((p,i)=>`<button class="tl" role="tab" aria-selected="false" data-i="${i}"><i><img src="assets/images/${encodeURIComponent(ICO[p[0]])}.png" data-b="assets/images/${encodeURIComponent(ICO[p[0]])}" data-id="${p[0]}" alt="" onerror="icErr(this)"></i><b>${p[1]}</b></button>`).join("");
 tg.onclick=e=>{const b=e.target.closest(".tl");if(!b)return;const i=+b.dataset.i;if(i==ta){ta=-1;tw.classList.remove("o");tg.querySelectorAll(".tl").forEach(x=>x.setAttribute("aria-selected","false"));return}
-ta=i;const p=P[i];tp.innerHTML=`<div class="ph" style="aspect-ratio:4/3"><span>Foto ${p[1]}</span><img src="${KI}${IMG[p[0]]}" alt="${p[1]}" onerror="this.remove()"></div><div><h3>${p[1]}</h3><p>${p[2]}</p><ul class="dl">${D[p[0]].spek.slice(0,4).map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("")}</ul><div class="acts"><button class="btn" data-d="${i}">Lihat Detail &amp; Harga</button><a class="btn o" target="_blank" rel="noopener" href="${WA+encodeURIComponent(`Hi Ada Kita! Saya tertarik dengan produk ${p[1]} dan ingin bertanya lebih lanjut.`)}">Tanya via WhatsApp</a></div></div>`;
+ta=i;const p=P[i];tp.innerHTML=`<div class="ph" style="aspect-ratio:4/3"><span>Foto ${p[1]}</span>${pic(IMG[p[0]],p[1])}</div><div><h3>${p[1]}</h3><p>${p[2]}</p><ul class="dl">${D[p[0]].spek.slice(0,4).map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join("")}</ul><div class="acts"><button class="btn" data-d="${i}">Lihat Detail &amp; Harga</button><a class="btn o" target="_blank" rel="noopener" href="${WA+encodeURIComponent(`Hi Ada Kita! Saya tertarik dengan produk ${p[1]} dan ingin bertanya lebih lanjut.`)}">Tanya via WhatsApp</a></div></div>`;
 tg.querySelectorAll(".tl").forEach(x=>x.setAttribute("aria-selected",x==b));tw.classList.add("o");if(innerWidth<=760)setTimeout(()=>tp.scrollIntoView({behavior:"smooth",block:"nearest"}),200)};
 tp.onclick=e=>{const d=e.target.closest("[data-d]");if(d)openD(+d.dataset.d,1)};
 r();route();
